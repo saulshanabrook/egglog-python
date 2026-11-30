@@ -4,6 +4,7 @@ _This project uses semantic versioning_
 
 ## UNRELEASED
 
+- Add `to_latex` for rendering expressions, e-graphs, and rules in Jupyter or as raw LaTeX.
 - Publish releases with `uv`, then tag and fast-forward `main` directly without a release PR or redundant CI.
 - Fix missing macOS wheels for standard CPython 3.14 when building alongside free-threaded Python.
 

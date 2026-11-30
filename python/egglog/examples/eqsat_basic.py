@@ -8,8 +8,6 @@ from __future__ import annotations
 
 from egglog import *
 
-egraph = EGraph()
-
 
 class Num(Expr):
     def __init__(self, value: i64Like) -> None: ...
@@ -31,14 +29,12 @@ i, j = vars_("i j", i64)
 egraph = EGraph()
 egraph.register(expr1, expr2)
 
-egraph.run(
-    ruleset(
-        rewrite(a + b).to(b + a),
-        rewrite(a * (b + c)).to((a * b) + (a * c)),
-        rewrite(Num(i) + Num(j)).to(Num(i + j)),
-        rewrite(Num(i) * Num(j)).to(Num(i * j)),
-    )
-    * 10
+rules = ruleset(
+    rewrite(a + b).to(b + a),
+    rewrite(a * (b + c)).to((a * b) + (a * c)),
+    rewrite(Num(i) + Num(j)).to(Num(i + j)),
+    rewrite(Num(i) * Num(j)).to(Num(i * j)),
 )
+egraph.run(rules * 10)
 
 egraph.check(expr1 == expr2)
