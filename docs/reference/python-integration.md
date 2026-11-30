@@ -732,6 +732,16 @@ frozen = egraph.freeze()
 str(frozen)
 ```
 
+### `to_latex`
+
+Use `to_latex(obj)` to inspect an expression, live or frozen e-graph, ruleset,
+rewrite, rule, fact, or action as math. It returns a `Latex` string containing
+the math source without delimiters. In Jupyter, display the result of
+`to_latex(obj)` to render it as an equation.
+
+See [View equality saturation as LaTeX](../how-to-guides/latex-view.md) for a
+runnable example.
+
 ### `display`
 
 In Jupyter, the default rich display for an e-graph is the interactive

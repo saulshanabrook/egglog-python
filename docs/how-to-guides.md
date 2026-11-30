@@ -8,4 +8,5 @@ file_format: mystnb
 :maxdepth: 1
 how-to-guides/parsing-and-running-program-strings
 how-to-guides/tracing
+how-to-guides/latex-view
 ```
