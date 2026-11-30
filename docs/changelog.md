@@ -4,6 +4,7 @@ _This project uses semantic versioning_
 
 ## UNRELEASED
 
+- Add `to_latex` to view expressions, rules, rulesets, and e-graphs as LaTeX, rendered as math in Jupyter [#410](https://github.com/egraphs-good/egglog-python/issues/410).
 - Publish releases with `uv`, then tag and fast-forward `main` directly without a release PR or redundant CI.
 - Fix missing macOS wheels for standard CPython 3.14 when building alongside free-threaded Python.
 

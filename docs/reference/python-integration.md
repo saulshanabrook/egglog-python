@@ -732,6 +732,22 @@ frozen = egraph.freeze()
 str(frozen)
 ```
 
+### `to_latex`
+
+Use {func}`egglog.to_latex` to view an expression, fact, rewrite, ruleset, or
+e-graph as LaTeX math. In Jupyter it is displayed as typeset math, and
+`str(...)` returns the LaTeX source:
+
+```{code-cell} python
+to_latex(debug_rules)
+```
+
+```{code-cell} python
+to_latex(egraph)
+```
+
+See {doc}`../how-to-guides/latex` for a longer example.
+
 ### `display`
 
 In Jupyter, the default rich display for an e-graph is the interactive

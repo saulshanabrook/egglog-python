@@ -9,6 +9,7 @@ from .conversion import *
 from .deconstruct import *
 from .egraph import *
 from .egraph import ActionLike as ActionLike
+from .latex import *
 from .runtime import define_expr_method as define_expr_method
 
 del ipython_magic
